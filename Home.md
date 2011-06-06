@@ -1,10 +1,5 @@
 Welcome to the x3dom wiki. On this wiki you will find important information about developing X3DOM. The information presented here is primarily for developers of X3DOM itself. For users, i.e. appliaction developers who want to build something using X3DOM, the [user documentation](http://x3dom.org/docs) is the right point to start.
 
-## Resources
-
-* [[TODO]]
-* [[GIT resources]]
-
 ## Contributing
 
 If you would like to contribute to X3DOM, there are severals ways you can do this. First you should subscribe to the developers mailing list, where the developers of X3DOM discuss the development of the library itself. If you want to use X3DOM and seek help and exchange of knowledge, please use the x3dom-users mailing list.
@@ -16,3 +11,11 @@ https://lists.sourceforge.net/lists/listinfo/x3dom-users
 
 Developers:
 https://lists.sourceforge.net/lists/listinfo/x3dom-developers
+
+## Developer guide
+
+* [[Overview]]
+* [[Getting started]]
+* [[Testing your chagnes]]
+* [[Contributing your changes back]]
+* [[GIT resources]]
