@@ -1,4 +1,4 @@
-Welcome to the x3dom wiki. On this wiki you will find important information about developing X3DOM. The information presented here is primarily for developers of X3DOM itself. For users, i.e. appliaction developers who want to build something using X3DOM, the [user documentation [http://x3dom.org/docs]] is the right point to start.
+Welcome to the x3dom wiki. On this wiki you will find important information about developing X3DOM. The information presented here is primarily for developers of X3DOM itself. For users, i.e. appliaction developers who want to build something using X3DOM, the [user documentation](http://x3dom.org/docs) is the right point to start.
 
 ## Resources
 
