@@ -3,8 +3,11 @@ A collection of informative links concerning GIT.
 General info
 ------------
 
-Website of GIT good start for basic info.
+Website of GIT good start for basic info.   
 [[http://git-scm.com/]]
+
+The help section also gives a good primer und using Git and all need to know about using GitHub.   
+http://help.github.com/
 
 Educational Videos / Talks
 --------------------------
