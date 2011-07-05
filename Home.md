@@ -24,5 +24,5 @@ The GitHub issue tracker does not allow to upload files. However, there's a serv
 * [[Overview]]
 * [[Getting started]]
 * [[Testing your chagnes]]
-* [[Contributing your changes back]]
+* [[Contributing your changes]]
 * [[GIT resources]]
