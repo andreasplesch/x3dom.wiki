@@ -19,9 +19,9 @@ https://github.com/x3dom/x3dom/issues
 **Uploading Files to the Issue Tracker**   
 The GitHub issue tracker does not allow to upload files. However, there's a service that does:
 
-[Gist](https://gist.github.com/)
+https://gist.github.com/
 
-Just upload your files to and copy/past the link into the issues.
+Just upload your files there and then copy/past the link into the issues.
 
 ## Developer guide
 
