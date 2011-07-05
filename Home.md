@@ -6,10 +6,10 @@ If you would like to contribute to X3DOM, there are severals ways you can do thi
 
 ## Mailing Lists
 
-Users:
+Users (if you are using X3DOM to build something):
 https://lists.sourceforge.net/lists/listinfo/x3dom-users
 
-Developers:
+Developers (discussion of X3DOM development itself):
 https://lists.sourceforge.net/lists/listinfo/x3dom-developers
 
 ## Issue Tracker
