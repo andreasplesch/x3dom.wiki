@@ -12,6 +12,10 @@ https://lists.sourceforge.net/lists/listinfo/x3dom-users
 **Developers** (discussion of X3DOM development itself)    
 https://lists.sourceforge.net/lists/listinfo/x3dom-developers
 
+
+Before posting, please read this text:
+http://catb.org/~esr/faqs/smart-questions.html
+
 ## Issue Tracker
 
 https://github.com/x3dom/x3dom/issues
