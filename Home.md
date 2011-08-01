@@ -29,6 +29,4 @@ Just copy and paste your file contents there and then copy the Gist URL into the
 * [[Getting started]]
 * [[Testing your chagnes]]
 * [[Contributing your changes]]
-* [[GIT resources]]
-* [[Cross Domain]]
 * [[Useful resources]]
