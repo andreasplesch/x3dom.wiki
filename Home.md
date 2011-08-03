@@ -29,10 +29,10 @@ Please report issues and attach patches here. For general help and questions dir
 
 **Uploading Files to the Issue Tracker**   
 The GitHub issue tracker does not allow to upload files. However, there's a service that helps you with sharing files:
-
 https://gist.github.com/
-
 Just copy and paste your file contents there and then copy the Gist URL into the issues form.
+
+It immensely helps us if you can provide a live web page illustrating your problem. So if you have webspace and can upload and post the URL with your issue, the chances we will have a look at it increase.
 
 ## Developer guide
 
