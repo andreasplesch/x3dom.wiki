@@ -2,7 +2,13 @@ Welcome to the x3dom wiki. On this wiki you will find important information abou
 
 ## Contributing
 
-If you would like to contribute to X3DOM, there are severals ways you can do this. First you should subscribe to the developers mailing list, where the developers of X3DOM discuss the development of the library itself. If you want to use X3DOM and seek help and exchange of knowledge, please use the x3dom-users mailing list.
+If you would like to contribute to X3DOM, there are severals ways you can do this. First you should subscribe to the developers mailing list, where the developers of X3DOM discuss the development of the library itself. 
+
+## Need help?
+If you want to use X3DOM and seek help and exchange of knowledge, please use the x3dom-users mailing list or the forums. Beginner questions usually have been asked already and in many cases the mailinglist or forum archives provide quick answers to many questions. 
+
+If you decided to post to the mailing list or forum, please include as much info as possible and describe your problem and what you tried already succinctly. Also read [[How To Ask Questions]] in order to increase the likelihood of receiving an answer that actually helps you.
+
 
 ## Mailing Lists
 
