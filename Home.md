@@ -12,9 +12,14 @@ https://lists.sourceforge.net/lists/listinfo/x3dom-users
 **Developers** (discussion of X3DOM development itself)    
 https://lists.sourceforge.net/lists/listinfo/x3dom-developers
 
+## Forums
+http://sourceforge.net/projects/x3dom/
+
 ## Issue Tracker
 
 https://github.com/x3dom/x3dom/issues
+
+Please report issues and attach patches here. For general help and questions direct you inquiry to the x3dom-users mailing list or one of the forums.
 
 **Uploading Files to the Issue Tracker**   
 The GitHub issue tracker does not allow to upload files. However, there's a service that helps you with sharing files:
