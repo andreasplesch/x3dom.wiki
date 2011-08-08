@@ -8,11 +8,11 @@ In order to analyze and debug your problem, please be more specific about the na
 
 The following info is genuinely helpful in analyzing your problem:
 
-    1. OS, Version, Architecture
-    2. GPU type, driver versions
-    3. Output of about:gpu in Chrome
-    4. Browsers and versions you tried and the results
-    5. Log output of X3DOM (javascript console)
+1. OS, Version, Architecture
+2. GPU type, driver versions
+3. Output of about:gpu in Chrome
+4. Browsers and versions you tried and the results
+5. Log output of X3DOM (javascript console)
 
 You can generate some of the information here http://doesmybrowsersupportwebgl.com/
 
