@@ -5,6 +5,5 @@ In order to increase the chances one of the core developers is having a look on 
 * Documentation patch (doc/guide/)
 * In case of a bug fix a short description of the fix
 
-Note: This section will be authored in the official docs in the future:
-
-    http://x3dom.org/docs/latest/internals/index.html
+Note: This section will be part of the official docs in the future: 
+[[http://x3dom.org/docs/latest/internals/index.html]]
