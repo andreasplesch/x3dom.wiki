@@ -34,7 +34,7 @@ Just copy and paste your file contents there and then copy the Gist URL into the
 
 It immensely helps us if you can provide a live web page illustrating your problem. So if you have webspace and can upload and post the URL with your issue, the chances we will have a look at it increase.
 
-## Developer guide
+## Contributors guide
 
 * [[Overview]]
 * [[Getting started]]
