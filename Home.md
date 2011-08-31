@@ -36,6 +36,9 @@ It immensely helps us if you can provide a live web page illustrating your probl
 
 ## Contributors guide
 
+Note: This section will be part of the official docs in the future: 
+[[http://x3dom.org/docs/latest/internals/index.html]]
+
 * [[Overview]]
 * [[Getting started]]
 * [[Testing your chagnes]]
