@@ -1,4 +1,4 @@
-Welcome to the x3dom developer wiki. On this wiki you will find important information about hot to contribute to X3DOM. If you are a developer who want to build something using X3DOM, the [developer documentation](http://www.x3dom.org/?page_id=2097) is the right point to start.
+Welcome to the x3dom developer wiki. On this wiki you will find important information about how to contribute to X3DOM. If you are a developer who wants to build something using X3DOM, the [developer documentation](http://www.x3dom.org/?page_id=2097) is the right point to start.
 
 ## Contributing
 
@@ -32,7 +32,7 @@ The GitHub issue tracker does not allow to upload files. However, there's a serv
 https://gist.github.com/
 Just copy and paste your file contents there and then copy the Gist URL into the issues form.
 
-It immensely helps us if you can provide a live web page illustrating your problem. So if you have webspace and can upload and post the URL with your issue, the chances we will have a look at it increase.
+It immensely helps us if you can provide a small test or live web page illustrating your problem. So, if you have webspace and can upload and post the URL with your issue, the chances we will have a look at it increase.
 
 ## Contributors guide
 
@@ -41,6 +41,6 @@ Note: This section will be part of the official docs in the future:
 
 * [[Overview]]
 * [[Getting started]]
-* [[Testing your chagnes]]
+* [[Testing your changes]]
 * [[Contributing your changes]]
 * [[Useful resources]]
