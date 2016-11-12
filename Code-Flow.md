@@ -1,0 +1,6 @@
+# Overview 
+X3dom goes through many steps to produce the graphical representation of a x3d scene. This document describes the main phases of this process starting from when the browser requests a new frame to be rendered in the designated space.
+
+# Setup
+The setup phase includes attaching a canvas with webgl context to the page, and installing listeners to change events inside the x3d subtree.
+# Parsing
