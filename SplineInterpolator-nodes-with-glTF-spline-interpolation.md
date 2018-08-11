@@ -19,7 +19,7 @@ any changes in behaviour. A value of say 'useTangents' would lead to the
 following changes in behaviour:
 
 Expect and require a and b type tangents in a keyValue triplet: inTangent
-(a<sub>i</sub>) value (p<sub>i</sub>) outTangent (b<sub>i</sub>).
+(__a<sub>i</sub>__) value (__p<sub>i</sub>__) outTangent (__b<sub>i</sub>__).
 Ignore the keyVelocity field.
 Use
 
