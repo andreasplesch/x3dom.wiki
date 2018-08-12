@@ -98,7 +98,7 @@ __S__<sup>T</sup> __H C__ =
 
 (__T0<sub>i</sub>__)s +
 
-__v__(s) =
+__v<sub>i</sub>__ =
 
 
 __v<sub>i</sub>__(2s<sup>3</sup> - 3s<sup>2</sup> + 1) +
