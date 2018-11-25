@@ -233,3 +233,15 @@ is a basic example:
 live:
 
 https://bghgary.github.io/glTF-Assets-Viewer/?manifest=https://raw.githubusercontent.com/KhronosGroup/glTF-Asset-Generator/master/Output/Manifest.json&folder=2&model=1
+
+# H-Anim skins
+
+http://www.web3d.org/documents/specifications/19774-1/V2.0/index.html
+
+http://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/hanim.html
+
+Simplest skinned example may be Boxman:
+
+http://www.web3d.org/x3d/content/examples/HumanoidAnimation/BoxManIndex.html
+
+Need to have a much simpler example.
