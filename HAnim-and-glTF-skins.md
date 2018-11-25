@@ -333,7 +333,8 @@ Need to have a much simpler example.
    -0.25000     0.00000     0.20000 
     0.25000     0.00000     0.20000
 '/>
-  <HAnimJoint DEF='node_1' center='0 0.9723 -0.0728' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='0 1 2 3 4 5 6 7 8 9 10 11' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1'>
+ <HAnimJoint DEF='glTFrootnode' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='' skinCoordWeight=''> 
+  <HAnimJoint DEF='node_1' center='0 0.9723 -0.0728' name='firstglTFjoint' skinCoordIndex='0 1 2 3 4 5 6 7 8 9 10 11' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1'>
     <HAnimJoint DEF='node_2' center='0.0956 0.9364 0' name='l_hip' skinCoordIndex='12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5'>
     </HAnimJoint>
   </HAnimJoint>
@@ -366,4 +367,7 @@ Need to have a much simpler example.
 
 The skin weights in HAnim refer to the _index_ in skincoordindex while the weights in glTF refer to the vertex index directly.
 
-glTF skinned mesh becomes HAnim skin field value.
+glTF skinned mesh becomes Humanoid skin field value.
+glTF joints of skin become HAnim joints of Humanoid with the same hierarchy.
+Ignore skeleton key (?).
+There may be multiple root joints in glTF. So probably best to have a dummy, null trafo skeleton root joint for Humanoid and bring all glTF joints under it.
