@@ -326,17 +326,42 @@ Need to have a much simpler example.
 ```html
 <HAnimHumanoid DEF='gltf_import' info='"authorName=Adam Smith" "authorEmail=aa" "copyright=(C) 2019 Adam Smith - aa" "humanoidVersion=2.0"' name='nonHumanoid' version='2.0'>
   <Coordinate DEF='SKINCOORD' containerField='skinCoord' point='
--0.05 1 0.05
- 0.05 1 0.05
- 0.03 0.97 -0.1
- -0.03 0.97 -0.1
- 0.03 0.94 -0.075
- -0.03 0.94 -0.075
+   -0.25000     0.00000    -0.20000 
+    0.25000     0.00000    -0.20000 
+   -0.25000     0.00000     0.00000 
+    0.25000     0.00000     0.00000 
+   -0.25000     0.00000     0.20000 
+    0.25000     0.00000     0.20000
 '/>
-  <HAnimJoint DEF='boxman_HumanoidRoot' center='0 0.9723 -0.0728' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='0 1 2 3 4 5 6 7 8 9 10 11' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1'>
-    <HAnimJoint DEF='boxman_l_hip' center='0.0956 0.9364 0' name='l_hip' skinCoordIndex='12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5'>
+  <HAnimJoint DEF='node_1' center='0 0.9723 -0.0728' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='0 1 2 3 4 5 6 7 8 9 10 11' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1'>
+    <HAnimJoint DEF='node_2' center='0.0956 0.9364 0' name='l_hip' skinCoordIndex='12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5'>
     </HAnimJoint>
   </HAnimJoint>
+  <Group containerField='skin'>
+    <Shape DEF='Plane'>
+      <Appearance>
+        <Material diffuseColor='0 0 1' transparency='0.5'/>
+      </Appearance> 
+      <IndexedFaceSet index='
+    0     1    2 
+    2     1    3 
+    2     3    4 
+    4     3    5 
+      '>
+        <Coordinate USE='SKINCOORD'/>
+      </IndexedFaceSet>
+    </Shape>
+  </Group>
+  <!-- top-level joint references --> 
+  <HAnimJoint USE='boxman_r_wrist' containerField='joints'/> 
+  <HAnimJoint USE='boxman_r_elbow' containerField='joints'/>
+  <!-- top-level segment references/none here/attachments --> 
+  <HAnimSegment USE='boxman_sacrum' containerField='segments'/> 
+  <HAnimSegment USE='boxman_l_thigh' containerField='segments'/>
+  <!-- top-level site references/none here/below segment subattachment --> 
+  <HAnimSite USE='boxman_l_middistal_tip' containerField='sites'/> 
+  <HAnimSite USE='boxman_r_middistal_tip' containerField='sites'/>  
 </HAnimHumanoid>
 ```
 
+The skin weights in  HAnim refer to the _index_ of vertex while the weights in glTF refer to the vertex directly. 
