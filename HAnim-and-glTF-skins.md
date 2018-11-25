@@ -32,4 +32,4 @@ The globalTransform is transform surrounding the skinned mesh node needs to be i
 
 https://github.com/KhronosGroup/glTF/pull/1195
 
-Strangely, the parent transform of skinned mesh nodes are ignored. But, the transform of the 'skeleton' root node is applied.
+Strangely, the parent transform of skinned mesh nodes are ignored. But, the transform of the 'skeleton' root node is applied. I believe the reason is that the globalJointTransforms already are global.
