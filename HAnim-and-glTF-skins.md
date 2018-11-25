@@ -319,3 +319,6 @@ Need to have a much simpler example.
    -0.38268     0.00000     0.00000     0.92388 
     0.00000     0.00000     0.00000     1.00000
 
+### Putting it together
+
+
