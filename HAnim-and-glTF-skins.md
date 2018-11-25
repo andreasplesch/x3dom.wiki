@@ -342,7 +342,7 @@ Need to have a much simpler example.
       <Appearance>
         <Material diffuseColor='0 0 1' transparency='0.5'/>
       </Appearance> 
-      <IndexedFaceSet index='
+      <IndexedTriangleSet index='
     0     1    2 
     2     1    3 
     2     3    4 
@@ -364,4 +364,6 @@ Need to have a much simpler example.
 </HAnimHumanoid>
 ```
 
-The skin weights in  HAnim refer to the _index_ of vertex while the weights in glTF refer to the vertex directly. 
+The skin weights in HAnim refer to the _index_ in skincoordindex while the weights in glTF refer to the vertex index directly.
+
+glTF skinned mesh becomes HAnim skin field value.
