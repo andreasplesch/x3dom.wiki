@@ -230,3 +230,6 @@ is a basic example:
   ]
 }
 ```
+live:
+
+https://bghgary.github.io/glTF-Assets-Viewer/?manifest=https://raw.githubusercontent.com/KhronosGroup/glTF-Asset-Generator/master/Output/Manifest.json&folder=2&model=1
