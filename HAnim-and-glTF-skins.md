@@ -321,4 +321,22 @@ Need to have a much simpler example.
 
 ### Putting it together
 
+#### template
+
+```html
+<HAnimHumanoid DEF='gltf_import' info='"authorName=Adam Smith" "authorEmail=aa" "copyright=(C) 2019 Adam Smith - aa" "humanoidVersion=2.0"' name='nonHumanoid' version='2.0'>
+  <Coordinate DEF='SKINCOORD' containerField='skinCoord' point='
+-0.05 1 0.05
+ 0.05 1 0.05
+ 0.03 0.97 -0.1
+ -0.03 0.97 -0.1
+ 0.03 0.94 -0.075
+ -0.03 0.94 -0.075
+'/>
+  <HAnimJoint DEF='boxman_HumanoidRoot' center='0 0.9723 -0.0728' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='0 1 2 3 4 5 6 7 8 9 10 11' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1'>
+    <HAnimJoint DEF='boxman_l_hip' center='0.0956 0.9364 0' name='l_hip' skinCoordIndex='12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5'>
+    </HAnimJoint>
+  </HAnimJoint>
+</HAnimHumanoid>
+```
 
