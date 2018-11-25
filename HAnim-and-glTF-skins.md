@@ -27,3 +27,9 @@ The jointMatrix transforms a mesh vertex to world space and is:
     jointMatrix[j] = inverse(globalTransform) * globalJointTransform[j] * inverseBindMatrix[j]
 
 The globalTransform is transform surrounding the skinned mesh node needs to be ignored per spec. and so is cancelled out.
+
+### skinned mesh node transform discussion
+
+https://github.com/KhronosGroup/glTF/pull/1195
+
+Strangely, the parent transform of skinned mesh nodes are ignored. But, the transform of the 'skeleton' root node is applied.
