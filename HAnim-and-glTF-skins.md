@@ -357,15 +357,14 @@ Need to have a much simpler example.
     </Shape>
   </Group>
   <!-- top-level joint references --> 
-  <HAnimJoint USE='boxman_r_wrist' containerField='joints'/> 
-  <HAnimJoint USE='boxman_r_elbow' containerField='joints'/>
-  <!-- top-level segment references/none here/attachments --> 
-  <HAnimSegment USE='boxman_sacrum' containerField='segments'/> 
-  <HAnimSegment USE='boxman_l_thigh' containerField='segments'/>
-  <!-- top-level site references/none here/below segment subattachment --> 
-  <HAnimSite USE='boxman_l_middistal_tip' containerField='sites'/> 
-  <HAnimSite USE='boxman_r_middistal_tip' containerField='sites'/>  
+  <HAnimJoint USE='glTFrootnode' containerField='joints'/> 
+  <HAnimJoint USE='node_1' containerField='joints'/>
+  <HAnimJoint USE='node_1_IBM' containerField='joints'/>
+  <HAnimJoint USE='node_2' containerField='joints'/>
+  <HAnimJoint USE='node_2_IBM' containerField='joints'/>
 </HAnimHumanoid>
+<TimeSensor DEF='ani0clock' interval='2' loop='true'/>
+<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='1 0 0 0 1 0 0 1.57 1 0 0 0'/>
 ```
 
 The skin weights in HAnim refer to the _index_ in skincoordindex while the weights in glTF refer to the vertex index directly.
