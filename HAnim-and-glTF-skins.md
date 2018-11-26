@@ -375,4 +375,9 @@ Ignore skeleton key (?).
 
 There may be multiple root joints in glTF. So probably best to have a dummy, null trafo skeleton root joint for Humanoid and bring all glTF joints under it.
 
-Use InverseBindMatrix in Wrapper Transform ? 
+Use InverseBindMatrix in Wrapper Joint ? 
+```xml
+<HAnimJoint name='gltfNodeJoint_0'>
+  <HAnimJoint name='IBM_for_NodeJoint_0' repeated skinweights and coordindices/>
+</HAnimJoint>
+```
