@@ -364,7 +364,9 @@ Need to have a much simpler example.
   <HAnimJoint USE='node_2_IBM' containerField='joints'/>
 </HAnimHumanoid>
 <TimeSensor DEF='ani0clock' interval='2' loop='true'/>
-<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='1 0 0 0 1 0 0 1.57 1 0 0 0'/>
+<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='-1 0 0 0 -1 0 0 0.7854 -1 0 0 0'/>
+<ROUTE fromNode='ani0clock' fromField='fraction_changed' toNode='ani0rotator' toField='set_fraction'/>
+<ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_2' toField='set_rotation'/>
 ```
 
 The skin weights in HAnim refer to the _index_ in skincoordindex while the weights in glTF refer to the vertex index directly.
