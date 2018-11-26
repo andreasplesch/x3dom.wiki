@@ -377,7 +377,7 @@ There may be multiple root joints in glTF. So probably best to have a dummy, nul
 
 Use InverseBindMatrix in Wrapper Joint ? 
 ```xml
-<HAnimJoint name='gltfNodeJoint_0'>
-  <HAnimJoint name='IBM_for_NodeJoint_0' repeated skinweights and coordindices/>
+<HAnimJoint name='gltfNodeJoint_0' no weights and indices>
+  <HAnimJoint name='IBM_for_NodeJoint_0' skinweights and coordindices/>
 </HAnimJoint>
 ```
