@@ -382,12 +382,14 @@ Use InverseBindMatrix in Wrapper Joint ?
 </HAnimJoint>
 ```
 
-It looks like these Humanoid fields which have values per joint are equivalent to IBM:
+It looks like these HAnim V2.0 Humanoid fields which have values per joint are equivalent to IBM:
 
 - jointBindingPositions
 - jointBindingRotations
 - jointBindingScales
 - skinBindingCoords, and
 - skinBindingNormals
+
+http://www.web3d.org/documents/specifications/19774-1/V2.0/HAnim/ObjectInterfaces.html#Humanoid
 
 These would still need to be implemented for x3dom.
