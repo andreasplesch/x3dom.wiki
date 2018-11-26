@@ -288,12 +288,12 @@ Need to have a much simpler example.
 
 ### joint indices, 6, which joint per vertex
 
-    0     0     0     0 
-    0     0     0     0 
-    1     0     0     0 
-    1     0     0     0 
-    1     0     0     0 
-    1     0     0     0 
+  0:    0     0     0     0 
+  1:    0     0     0     0 
+  2:    1     0     0     0 
+  3:    1     0     0     0 
+  4:    1     0     0     0 
+  5:    1     0     0     0 
 
 ### inverse bind matrices (per joint), 2
 
@@ -333,9 +333,12 @@ Need to have a much simpler example.
    -0.25000     0.00000     0.20000 
     0.25000     0.00000     0.20000
 '/>
- <HAnimJoint DEF='glTFrootnode' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='' skinCoordWeight=''> 
-  <HAnimJoint DEF='node_1' center='0 0.9723 -0.0728' name='firstglTFjoint' skinCoordIndex='0 1 2 3 4 5 6 7 8 9 10 11' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1'>
-    <HAnimJoint DEF='node_2' center='0.0956 0.9364 0' name='l_hip' skinCoordIndex='12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43' skinCoordWeight='1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0.5 0.5 0.5 0.5 0.5 0.5 0.5 0.5'>
+  <HAnimJoint DEF='glTFrootnode' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='' skinCoordWeight=''> 
+    <HAnimJoint DEF='node_1' name='firstglTFjoint' skinCoordIndex='' skinCoordWeight=''>
+      <HAnimJoint DEF='node_1_IBM' translation='0 0 0.2' name='IBMfirstglTFjoint' skinCoordIndex='0 1' skinCoordWeight='1 1'/>
+      <HAnimJoint DEF='node_2' name='secondglTFjoint' skinCoordIndex='' skinCoordWeight=''>
+        <HAnimJoint DEF='node_2_IBM' translation='0 0 0' name='IBMsecondglTFjoint' skinCoordIndex='2 3 4 5' skinCoordWeight='1 1 1 1'/>
+      </HAnimJoint>
     </HAnimJoint>
   </HAnimJoint>
   <Group containerField='skin'>
