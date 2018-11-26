@@ -368,6 +368,11 @@ Need to have a much simpler example.
 The skin weights in HAnim refer to the _index_ in skincoordindex while the weights in glTF refer to the vertex index directly.
 
 glTF skinned mesh becomes Humanoid skin field value.
+
 glTF joints of skin become HAnim joints of Humanoid with the same hierarchy.
+
 Ignore skeleton key (?).
+
 There may be multiple root joints in glTF. So probably best to have a dummy, null trafo skeleton root joint for Humanoid and bring all glTF joints under it.
+
+Use InverseBindMatrix in Wrapper Transform ? 
