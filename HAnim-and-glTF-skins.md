@@ -402,3 +402,7 @@ It looks like these HAnim V2.0 Humanoid fields which have values per joint are e
 http://www.web3d.org/documents/specifications/19774-1/V2.0/HAnim/ObjectInterfaces.html#Humanoid
 
 These would still need to be implemented for x3dom.
+
+Candidate for another manual conversion:
+
+https://bghgary.github.io/glTF-Assets-Viewer/?manifest=https://raw.githubusercontent.com/KhronosGroup/glTF-Asset-Generator/master/Output/Manifest.json&folder=2&model=10
