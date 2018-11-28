@@ -372,6 +372,7 @@ Need to have a much simpler example.
 <ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_2' toField='set_rotation'/>
 </Scene>
 ```
+see http://andreasplesch.github.io/Library/Models/HAnim/glTF/InlineViewer.html
 
 The skin weights in HAnim refer to the _index_ in skincoordindex while the weights in glTF refer to the vertex index directly.
 
