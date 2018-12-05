@@ -403,6 +403,10 @@ http://www.web3d.org/documents/specifications/19774-1/V2.0/HAnim/ObjectInterface
 
 These would still need to be implemented for x3dom.
 
-Candidate for another manual conversion:
+Candidates for another manual conversion:
 
-https://bghgary.github.io/glTF-Assets-Viewer/?manifest=https://raw.githubusercontent.com/KhronosGroup/glTF-Asset-Generator/master/Output/Manifest.json&folder=2&model=10
+- https://bghgary.github.io/glTF-Assets-Viewer/?manifest=https://raw.githubusercontent.com/KhronosGroup/glTF-Asset-Generator/master/Output/Manifest.json&folder=2&model=10
+
+- https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0/RiggedSimple , cleaned here: https://github.com/andreasplesch/glTF-Sample-Models/tree/simpleRiggedSimple/2.0/RiggedSimple/glTF
+
+[[RiggedSimple conversion|RiggedSimple_conversion]]
