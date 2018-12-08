@@ -360,5 +360,7 @@ To make manual porting easier, the glTF was cleaned from redundant and no-op ani
 }
 ```
 
-The scene consists of one node which has two children. The first child is a transform hierarchy without a mesh. It needs to be included in the scene graph this way although it also referenced as a joint by the referenced skin. The second child is skinned mesh. The skin skeleton has two joints. The second joint is a child of the first joint.
+The scene consists of one node which has two children. The first child is a transform hierarchy without a mesh. It needs to be included in the scene graph this way although it also referenced as the root joint by the referenced skin. It needs to be in the scene graph to have a defined world transform. The second child is skinned mesh. The skin skeleton has two joints. The second joint is a child of the first joint.
+
+
 
