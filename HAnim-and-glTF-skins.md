@@ -409,4 +409,4 @@ Candidates for another manual conversion:
 
 - https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0/RiggedSimple , cleaned here: https://github.com/andreasplesch/glTF-Sample-Models/tree/simpleRiggedSimple/2.0/RiggedSimple/glTF
 
-[[RiggedSimple conversion|RiggedSimple_conversion]]
+[[RiggedSimple conversion|RiggedSimple-glTF-conversion]]
