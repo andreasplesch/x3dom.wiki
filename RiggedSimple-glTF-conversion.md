@@ -380,7 +380,6 @@ The scene consists of one node which has two children. The first child is a tran
             "type": "SCALAR"
         },
 ```
-```
     0 
     1 
     2 
@@ -945,4 +944,5 @@ The scene consists of one node which has two children. The first child is a tran
    67 
    61 
    95 
-```
+
+### 1
