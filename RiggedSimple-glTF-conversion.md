@@ -4,6 +4,7 @@ RiggedSimple at https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2
 
 To make manual porting easier, the glTF was cleaned from redundant and no-op animation content: https://github.com/andreasplesch/glTF-Sample-Models/tree/simpleRiggedSimple/2.0/RiggedSimple/glTF 
 
+## glTF json
 ```json
 {
     "asset": {
@@ -362,9 +363,9 @@ To make manual porting easier, the glTF was cleaned from redundant and no-op ani
 
 The scene consists of one node which has two children. The first child is a transform hierarchy without a mesh. It needs to be included in the scene graph this way although it also referenced as the root joint by the referenced skin. It needs to be in the scene graph to have a defined world transform. The second child is skinned mesh. The skin skeleton has two joints. The second joint is a child of the first joint.
 
-##  accessors
+##  accessors to binary buffer
 
-### 0
+### 0 - indices
 ```json
         {
             "bufferView": 0,
@@ -945,7 +946,7 @@ The scene consists of one node which has two children. The first child is a tran
    61 
    95 
 
-### 1
+### 1 - joints per vertex
 ```json
             "bufferView": 1,
             "byteOffset": 0,
@@ -1063,7 +1064,7 @@ The scene consists of one node which has two children. The first child is a tran
     1     0     0     0 
     1     0     0     0 
 ```
-### 2
+### 2 - normal per vertex
 ```js
 
             "bufferView": 2,
@@ -1180,7 +1181,7 @@ The scene consists of one node which has two children. The first child is a tran
     0.27742    -0.66976     0.68881 
     0.14143    -0.71101     0.68882 
 ```
-### 3
+### 3 - vertex positions
 ```js
 
             "bufferView": 2,
@@ -1297,7 +1298,7 @@ The scene consists of one node which has two children. The first child is a tran
     0.17224    -0.41582     4.57508 
     0.08781    -0.44143     4.57508 
 ```
-### 4
+### 4 - weights per vertex
 ```js
 
             "bufferView": 3,
@@ -1416,7 +1417,7 @@ The scene consists of one node which has two children. The first child is a tran
     1.00000     0.00000     0.00000     0.00000 
     1.00000     0.00000     0.00000     0.00000 
 ```
-### 5
+### 5 - animation input, key
 ```js
 
             "bufferView": 4,
@@ -1436,7 +1437,7 @@ The scene consists of one node which has two children. The first child is a tran
     1.04167 
     2.08333 
 ```
-### 6
+### 6 - animation output, rotation quaternion key value
 ```js
             "bufferView": 5,
             "byteOffset": 48,
@@ -1461,7 +1462,7 @@ The scene consists of one node which has two children. The first child is a tran
     0.29338    -0.00009    -0.00028    -0.95600 
    -0.00205    -0.00000    -0.00029    -1.00000 
 ```
-### 7
+### 7 - inverse bind matrix per joint 
 ```js
 
 
@@ -1518,4 +1519,54 @@ The scene consists of one node which has two children. The first child is a tran
     0.00058     1.00000     0.00258     0.00000 
    -0.00000    -0.00682     0.02796     1.00000 
 ```
-
+## X3D
+### xml
+```xml
+<Scene>
+<HAnimHumanoid DEF='gltf_import' info='"authorName=Adam Smith" "authorEmail=aa" "copyright=(C) 2019 Adam Smith - aa" "humanoidVersion=2.0"' name='nonHumanoid' version='2.0'>
+  <Coordinate DEF='SKINCOORD' containerField='skinCoord' point='
+   -0.25000     0.00000    -0.20000 
+    0.25000     0.00000    -0.20000 
+   -0.25000     0.00000     0.00000 
+    0.25000     0.00000     0.00000 
+   -0.25000     0.00000     0.20000 
+    0.25000     0.00000     0.20000
+'/>
+  <HAnimJoint DEF='glTFrootnode' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='' skinCoordWeight=''> 
+    <HAnimJoint DEF='node_1' name='firstglTFjoint' skinCoordIndex='' skinCoordWeight=''
+     translation='0 -0.2 0' rotation='-1 0 0 1.57'>
+      <HAnimJoint DEF='node_1_IBM' translation='0 0 0.2' name='IBMfirstglTFjoint' skinCoordIndex='0 1' skinCoordWeight='1 1'/>
+      <HAnimJoint DEF='node_2' name='secondglTFjoint' skinCoordIndex='' skinCoordWeight=''
+       translation='0 0 0.2' rotation='-1 0 0 0.5235'>
+        <HAnimJoint DEF='node_2_IBM' translation='0 0 0' name='IBMsecondglTFjoint' skinCoordIndex='2 3 4 5' skinCoordWeight='1 1 1 1'/>
+      </HAnimJoint>
+    </HAnimJoint>
+  </HAnimJoint>
+  <Group containerField='skin'>
+    <Shape DEF='Plane'>
+      <Appearance>
+        <Material diffuseColor='0 0 1' transparency='0.5'/>
+      </Appearance> 
+      <IndexedTriangleSet solid='false' index='
+    0     1    2 
+    2     1    3 
+    2     3    4 
+    4     3    5 
+      '>
+        <Coordinate USE='SKINCOORD'/>
+      </IndexedTriangleSet>
+    </Shape>
+  </Group>
+  <!-- top-level joint references --> 
+  <HAnimJoint USE='glTFrootnode' containerField='joints'/> 
+  <HAnimJoint USE='node_1' containerField='joints'/>
+  <HAnimJoint USE='node_1_IBM' containerField='joints'/>
+  <HAnimJoint USE='node_2' containerField='joints'/>
+  <HAnimJoint USE='node_2_IBM' containerField='joints'/>
+</HAnimHumanoid>
+<TimeSensor DEF='ani0clock' cycleInterval='2' loop='true'/>
+<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='-1 0 0 0 -1 0 0 0.7854 -1 0 0 0'/>
+<ROUTE fromNode='ani0clock' fromField='fraction_changed' toNode='ani0rotator' toField='set_fraction'/>
+<ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_2' toField='set_rotation'/>
+</Scene>
+```
