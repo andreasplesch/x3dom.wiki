@@ -1525,6 +1525,7 @@ vertex index added
 ### xml
 ```xml
 <Scene>
+<Transform DEF='node_0' rotation='1 0 0 1.57'>
 <HAnimHumanoid DEF='gltf_import' info='"authorName=Adam Smith" "authorEmail=aa" "copyright=(C) 2019 Adam Smith - aa" "humanoidVersion=2.0"' name='nonHumanoid' version='2.0'>
   <Coordinate DEF='SKINCOORD' containerField='skinCoord' point='
     0.00000    -1.00000    -4.57508 
@@ -1625,7 +1626,7 @@ vertex index added
     0.08781    -0.44143     4.57508 
 '/>
   <HAnimJoint DEF='glTFrootnode' containerField='skeleton' name='HumanoidRoot' skinCoordIndex='' skinCoordWeight=''> 
-    <HAnimJoint DEF='node_1' name='firstglTFjoint' skinCoordIndex='' skinCoordWeight=''
+    <HAnimJoint DEF='node_2' name='firstglTFjoint' skinCoordIndex='' skinCoordWeight=''
      translation='0.0,
                 -3.156060017772689e-7,
                 -4.1803297996521'
@@ -1634,7 +1635,7 @@ vertex index added
                 -0.0,
                 -0.0,
                 -0.7094652056694031'>
-      <HAnimJoint DEF='node_1_IBM' name='IBMfirstglTFjoint' 
+      <HAnimJoint DEF='node_2_IBM' name='IBMfirstglTFjoint' 
           translation='0.00000     4.18024     0.02793'
           rotation=' 1, 0, 0, 1.5707963'
           matrix='
@@ -1644,12 +1645,12 @@ vertex index added
     0.00000     4.18024     0.02793     1.00000 '
           skinCoordIndex=' 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,70'
           skinCoordWeight=' 1.00000,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,1.00000,0.73860,0.73860,0.73860' />
-      <HAnimJoint DEF='node_2' name='secondglTFjoint' skinCoordIndex='' skinCoordWeight=''
+      <HAnimJoint DEF='node_3' name='secondglTFjoint' skinCoordIndex='' skinCoordWeight=''
        translation='
                 0.0,
                 4.18717098236084,
                 0.0' >
-        <HAnimJoint DEF='node_2_IBM' name='IBMsecondglTFjoint'
+        <HAnimJoint DEF='node_3_IBM' name='IBMsecondglTFjoint'
            translation='-0.00000    -0.00682     0.02796'
            rotation='1, 0, 0, 1.5707963'
            matrix='
@@ -1776,11 +1777,12 @@ vertex index added
   </Group>
   <!-- top-level joint references --> 
   <HAnimJoint USE='glTFrootnode' containerField='joints'/> 
-  <HAnimJoint USE='node_1' containerField='joints'/>
-  <HAnimJoint USE='node_1_IBM' containerField='joints'/>
   <HAnimJoint USE='node_2' containerField='joints'/>
   <HAnimJoint USE='node_2_IBM' containerField='joints'/>
+  <HAnimJoint USE='node_3' containerField='joints'/>
+  <HAnimJoint USE='node_3_IBM' containerField='joints'/>
 </HAnimHumanoid>
+</Transform>
 <TimeSensor DEF='ani0clock' cycleInterval='2' loop='true'/>
 <OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' 
   keyValue='
@@ -1788,7 +1790,7 @@ vertex index added
      0.9999995, -0.0003068, -0.0009544, 5.6876664
     -0.9901418, 0, -0.1400688, 6.2790445'/>
 <ROUTE fromNode='ani0clock' fromField='fraction_changed' toNode='ani0rotator' toField='set_fraction'/>
-<ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_2' toField='set_rotation'/>
+<ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_3' toField='set_rotation'/>
 </Scene>
 ```
 
