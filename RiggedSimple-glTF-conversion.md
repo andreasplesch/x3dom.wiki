@@ -1685,7 +1685,11 @@ vertex index added
   <HAnimJoint USE='node_2_IBM' containerField='joints'/>
 </HAnimHumanoid>
 <TimeSensor DEF='ani0clock' cycleInterval='2' loop='true'/>
-<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='-0.9901418, 0, -0.1400688, 6.2790445 0.9999995, -0.0003068, -0.0009544, 3.1415927 -0.9901418, 0, -0.1400688, 6.2790445'/>
+<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' 
+  keyValue='
+    -0.9901418, 0, -0.1400688, 6.2790445
+     0.9999995, -0.0003068, -0.0009544, 5.6876664
+    -0.9901418, 0, -0.1400688, 6.2790445'/>
 <ROUTE fromNode='ani0clock' fromField='fraction_changed' toNode='ani0rotator' toField='set_fraction'/>
 <ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_2' toField='set_rotation'/>
 </Scene>
