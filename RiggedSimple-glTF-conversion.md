@@ -1663,7 +1663,7 @@ vertex index added
     </HAnimJoint>
   </HAnimJoint>
   <Group containerField='skin'>
-    <Shape DEF='Plane'>
+    <Shape DEF='skinMesh'>
       <Appearance>
         <Material diffuseColor='
                     0.27963539958000185,
@@ -1685,7 +1685,7 @@ vertex index added
   <HAnimJoint USE='node_2_IBM' containerField='joints'/>
 </HAnimHumanoid>
 <TimeSensor DEF='ani0clock' cycleInterval='2' loop='true'/>
-<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='-1 0 0 0 -1 0 0 0.7854 -1 0 0 0'/>
+<OrientationInterpolator DEF='ani0rotator' key='0 0.5 1' keyValue='-0.9901418, 0, -0.1400688, 6.2790445 0.9999995, -0.0003068, -0.0009544, 3.1415927 -0.9901418, 0, -0.1400688, 6.2790445'/>
 <ROUTE fromNode='ani0clock' fromField='fraction_changed' toNode='ani0rotator' toField='set_fraction'/>
 <ROUTE fromNode='ani0rotator' fromField='value_changed' toNode='node_2' toField='set_rotation'/>
 </Scene>
