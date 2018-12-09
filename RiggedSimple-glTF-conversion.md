@@ -1794,16 +1794,17 @@ vertex index added
 </Scene>
 ```
 
+see http://andreasplesch.github.io/Library/Models/HAnim/glTF/RiggedSimple.html
+
+
 ## skinCoordIndex
 
-In glTF, each vertex index is affected by all joints. Many joints may have a 0 weight for a vertex. So all indices need to be listed in skinCoordIndex for a joint. It would be possible to optimize by omitting those indices which have a 0 weight.
-```
-- loop over Weight_0, w0, w0_i
--- loop over four weights w, w_i
--- if w not 0, it is a good joint: 
---- add by skinCoordIndex[Joint_0[w0_i][w_i]].push(w0_i)
---- and skindCoordWeight[Joint_0[w0_i][w_i]].push(w)
-```
+In glTF, each vertex index is affected by all joints. Many joints may have a 0 weight for a vertex. So all indices need to be listed in skinCoordIndex for a joint. It is possible to optimize by omitting those indices which have a 0 weight.
+
+- combine joint ids, weights and vertex indices into triplets and all into a single list
+- filter out triplets which use joint 0 and which have a non zero weight
+- split filtered triplet into index list and weight list
+
 ## skinCoordWeight
 
 In glTF, the weights are listed per vertex in the same order as the joints are listed. So if a vertex has a '1 0 0 0' Joint_0 value and a '0.25 0.75 0 0' Weight_0 value, joint 0 has a weight of 0.75 and joint 1 has weight of 0.25. Therefore it is necessary to look up each weight for the skinCoordWeight field.
