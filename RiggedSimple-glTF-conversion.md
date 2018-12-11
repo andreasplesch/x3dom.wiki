@@ -1522,7 +1522,7 @@ vertex index added
    -0.00000    -0.00682     0.02796     1.00000 
 ```
 ## X3D
-### xml
+### experimental xml
 ```xml
 <Scene>
 <Transform DEF='node_0' rotation='1 0 0 1.57'>
