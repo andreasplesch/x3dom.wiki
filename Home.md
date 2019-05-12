@@ -1,3 +1,5 @@
+[![Netlify Status](https://api.netlify.com/api/v1/badges/3f10f581-38a9-402a-873b-262cffbc005a/deploy-status)](https://app.netlify.com/sites/x3dom/deploys)
+
 Welcome to the x3dom developer wiki. On this wiki you will find important information about how to contribute to X3DOM. If you are a developer who wants to build something using X3DOM, the [developer documentation](http://www.x3dom.org/?page_id=2097) is the right point to start.
 
 ## Contributing
