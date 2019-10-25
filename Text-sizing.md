@@ -1,1 +1,16 @@
-Text
+
+# https://www.web3d.org/x3d/content/examples/ConformanceNist/Appearance/FontStyle/size_spacingIndex.html
+
+## x3dom
+
+x3dom needs `justify="BEGIN FIRST"` (default is `"MIDDLE MIDDLE"`)
+
+![image](https://user-images.githubusercontent.com/6171115/67605029-3082d800-f74b-11e9-817a-dec0dc668191.png)
+
+## x_ite
+
+![image](https://user-images.githubusercontent.com/6171115/67605206-b0a93d80-f74b-11e9-92b4-e53bf5bce0a8.png)
+
+## freeWrl
+
+![image](https://user-images.githubusercontent.com/6171115/67605277-e6e6bd00-f74b-11e9-896a-01775f38df63.png)
