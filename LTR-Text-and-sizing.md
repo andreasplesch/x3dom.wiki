@@ -22,3 +22,10 @@ https://gist.github.com/andreasplesch/557a8b39b9f847bb81db1427a8f233b1#file-text
 
 ![image](https://user-images.githubusercontent.com/6171115/67613196-bb2dfc00-f778-11e9-8f8f-d26841d24736.png)
 
+## Octaga
+
+![image](https://user-images.githubusercontent.com/6171115/67613219-fe886a80-f778-11e9-8244-b105895d932e.png)
+
+## BSContact
+
+![image](https://user-images.githubusercontent.com/6171115/67613251-6c349680-f779-11e9-95d0-c288b28f9b15.png)
