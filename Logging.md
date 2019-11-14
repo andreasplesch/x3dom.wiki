@@ -51,7 +51,7 @@ A design which accommodates these goals is proposed.
 
 #### Summary
 
-To accommodate stated design goals, a global logging feature acting on a scene wide level is proposed. The X3D browser gains a capability to switch logging on or off while respecting scene content restrictions on logging. Only events which participate in routes, and only events in the name scope of the main scene are logged. These restrictions protects the security of Inline or Prototype name scopes. If logging of events internal to Inline or Prototype nodes is required, such events have to be explicitly made available to the main scene via EXPORT/IMPORT statements or Prototype interfaces. Logging output is directed to the Browser console, and is provided in an easy to parse, well defined, textual format.
+To accommodate stated design goals, a global logging feature acting on a scene wide level is proposed. The X3D browser gains a capability to switch logging on or off while respecting scene content restrictions on logging. Only events which participate in routes, and only events in the name scope of the main scene are logged. These restrictions protect the security of Inline or Prototype name scopes. If logging of events internal to Inline or Prototype nodes is required, such events have to be explicitly made available to the main scene via EXPORT/IMPORT statements or Prototype interfaces. Logging output is directed to the Browser console, and is provided in an easy to parse, well defined, textual format.
 
 The specification mechanism to achieve this capability are Browser options which can be accessed via the Scene Access Interface (SAI).
 
