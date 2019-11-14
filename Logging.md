@@ -87,7 +87,7 @@ Only events which participate in ROUTEs are logged. This limitation is a mechani
 
 #### Scene Control of Logging by 'maxLogLevel' metadata
 
-Scene authors may wish to restrict logging. For this purpose, a scene can include MetadataString node with name "maxLogLevel" and the desired logging level as value (for example, "None") in a WorldInfo node, contained in a MetadataSet. A browser is required to restrict logging to this value, regardless of what 'logLevel' value is currently set. Please note that if scene content is available in editable form to a user, there is no possibility of securing content.
+Scene authors may wish to restrict logging. For this purpose, a scene can include a MetadataString node with name "maxLogLevel" and the desired logging level as value (for example, "None") in a WorldInfo node, optionally contained in a MetadataSet. A browser is required to restrict logging to this value, regardless of what 'logLevel' value is currently set. Please note that if scene content is available in editable form to a user, there is no possibility of securing content.
 
 https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html#WorldInfo
 
