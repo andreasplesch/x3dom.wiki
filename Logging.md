@@ -27,6 +27,9 @@ these events are usually the only one of interest.
 
 https://raw.githack.com/andreasplesch/x3dom/dcde5c67281c1a3dae6b20b1944065d24d369711/test/functional/widgetPlaneSensor.html
 
+updated:
+https://raw.githack.com/andreasplesch/x3dom/EventLogger/test/functional/widgetPlaneSensor.html
+
 
 ### Spec. Details
 
