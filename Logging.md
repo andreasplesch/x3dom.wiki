@@ -73,11 +73,11 @@ A browser may choose to allow intermediate values. For example, a 'Sensors' valu
 
 Logging output is textual in UTF-8 encoding. Each event is logged on one line to the Browser console. Output string formatting is based on a need for legal values in the XML encoding corresponding to each type (for example, SFTime is a double-precision float). Values are separated by a comma (with no whitespace). Comment lines are allowed and encouraged for clarity,and begin with '#'.  Examples:
 
-\# timestamp, sending node type, DEF name, field name, field type, field value
-
+```
+# timestamp, sending node type, DEF name, field name, field type, field value
 9876432.10,Material,myMaterial,diffuseColor,SFColor,0.1 0.2 0.3
-
 9876432.20,Text,myTextNode,string,MFString,'"Hello" "Cruel,Comma"'
+```
 
 #### Scope
 
