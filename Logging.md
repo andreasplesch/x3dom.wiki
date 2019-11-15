@@ -65,9 +65,9 @@ Section 9.2.4 lists currently available browser options. A new option 'LogLevel'
 
 ##### LogLevel values
 
-Support for 'None' and 'Full' is required. 'None' switches off logging completely, producing no output to the console. 'Full' switches logging on for all events which participate in ROUTEs.
+Support for 'None' and 'Full' is required. 'None' switches off logging completely, producing no output to the console. 'Full' switches logging on for all events which participate in ROUTE statements.
 
-A browser may choose to allow intermediate values, for example 'Sensors' for only logging Sensor events.
+A browser may choose to allow intermediate values. For example, a 'Sensors' value would cause logging of Sensor events only.
 
 #### Logging output format
 
