@@ -57,7 +57,7 @@ The specification mechanism to achieve this capability are Browser options which
 
 #### The LogLevel browser option
 
-[Section 9.2.4](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html#t-BrowserProperties) lists currently available browser options. A new option 'LogLevel' is proposed. Setting this option with a browser specific method as outlined in the section requests logging from a X3D browser. The browser then is required to restrict logging as defined in scene content by a Metadata string value of name 'maxLogLevel'.
+[Section 9.2.4](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html#t-BrowserProperties) lists currently available browser options. A new option 'LogLevel' is proposed. Setting this option with a browser specific method as outlined in the section requests logging from a X3D browser. The browser then is required to restrict logging as defined in scene content by a Metadata string value of name 'maxLogLevel' (see below for details).
 
 Table 9.2 amendment:
 
@@ -91,7 +91,7 @@ Only events which participate in ROUTE statements are logged. This requirement i
 
 #### Scene Control of Logging by 'maxLogLevel' Metadata
 
-Scene authors may wish to restrict logging. For this purpose, a scene can include a MetadataString node with name "maxLogLevel" and the desired logging level as value (for example, "None") in a [WorldInfo](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html#WorldInfo) node, optionally contained in a MetadataSet. A browser is required to restrict logging to this value, regardless of what 'logLevel' value is currently set as a Browser option. Please note that if scene content is available in editable form to a user, there is no possibility of securing content.
+By default, there is no restriction to logging when requested. However, scene authors may wish to restrict logging. For this purpose, a scene author may include a MetadataString node with name "maxLogLevel" and the desired logging level as value (for example, "None") in a [WorldInfo](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html#WorldInfo) node, optionally contained in a MetadataSet. A browser is required to restrict logging to this value, regardless of what 'logLevel' value is currently set as a Browser option. Please note that if scene content is available in editable form to a user, there is no possibility of securing content.
 
 #### SAI consideration
 
