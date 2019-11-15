@@ -57,7 +57,7 @@ The specification mechanism to achieve this capability are Browser options which
 
 #### The LogLevel browser option
 
-Section 9.2.4 lists currently available browser options. A new option 'LogLevel' is proposed. Setting this option with a browser specific method as outlined in the section requests logging from a X3D browser. The browser then is required to restricts logging as defined in scene content by a Metadata string value of name 'maxLogLevel'.
+Section 9.2.4 lists currently available browser options. A new option 'LogLevel' is proposed. Setting this option with a browser specific method as outlined in the section requests logging from a X3D browser. The browser then is required to restrict logging as defined in scene content by a Metadata string value of name 'maxLogLevel'.
 
 | Name | Description | Type/valid range | Default |
 | ---- | ----------- | ---------------- | ------- |
