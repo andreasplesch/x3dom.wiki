@@ -97,6 +97,14 @@ By default, there is no restriction to logging when requested. However, scene au
 
 Other than amending table 9.2, no changes to the SAI specifications are required.
 
+#### Integration into spec.
+
+As a scene wide feature and as core features such as ROUTE tatements and Metadata are involved, integration of Logging as outlined above may best occur in the [Core component](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/core.html). To minimize disruption of existing section numbering, a new section _7.2.6 Logging_ is proposed.
+
+If Logging is deemed to be an optional capability of a browser, alternatively the [Networking component](https://www.web3d.org/documents/specifications/19775-1/V3.3/Part01/components/networking.html) may host a new _9.2.7 Logging_ section as Browser options are also hosted by this component.
+
+Finally, another option may be an entire new component: 42 Logging component. In addition to scene wide logging, such a new component could also specify a Logger node, or perhaps a TextConverter node.
+
 
 ## Mantis
 
