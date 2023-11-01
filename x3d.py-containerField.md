@@ -30,7 +30,13 @@ start && $0 !~ 'self.IS' && $0 !~ 'self.metadata' && $0 ~ '# output this SFNode'
   sub(':', '', field);  
   print; next; }
 start && NR == SFNodeNR + 1 {
-   sub(')', ', field="' field ')");
+   sub(')', ', field="' field '")');
    print; next; }
-MFNode   
-
+start && $0 ~ '# walk each child in list, if any (avoid empty list recursion)' {
+  MFNodeNR = NR;
+  field = substr($2, 5);
+  sub(':', '', field);  
+  print; next; }
+start && NR == MFNodeNR + 2 && $0 ~ 'result += each.XML(indentLevel=indentLevel+1, syntax=syntax)' {
+  sub(')', ', field="' field '")');
+   print; next; }
